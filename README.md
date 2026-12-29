@@ -78,6 +78,13 @@ Highlights:
   The **`max_sharpe` trap**: unconstrained tangency portfolios report
   +0.25 Sharpe while actually destroying capital (−94% MDD, −16% CAGR)
   via volatility drag.
+- [`11_cross_market_robustness`](research/11_cross_market_robustness/) —
+  Same four signals on ten U.S. sector ETFs and eight China A-share
+  indices, including the CSI 300 and CSI 500. Twelve-month momentum
+  changes sign (−0.26 U.S., +0.36 China). See also
+  [`10_cn_factors`](research/10_cn_factors/) and
+  [`14_hk_factors`](research/14_hk_factors/). These use cash indices,
+  ETFs and stocks, not futures.
 - [`02_survivorship_bias_impact`](research/02_survivorship_bias_impact/) —
   Synthetic demonstration that a naïve survivorship-biased backtest
   inflates Sharpe by **+0.135 units** on a synthetic panel calibrated
