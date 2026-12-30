@@ -77,13 +77,14 @@ On the three metrics that actually matter to a PM — risk-adjusted
 return (Sharpe), geometric return (CAGR), and drawdown — the humble
 `equal_weight` book is:
 
-- The only method with a positive Sharpe, and the least negative CAGR of the four — note that all four CAGRs are negative over this window
-- Tied with `inverse_vol` on drawdown
+- Ahead of `inverse_vol` and `minimum_variance` on both Sharpe (+0.02 vs −0.05 and −0.20) and CAGR. Only `max_sharpe` posts a higher Sharpe (+0.25), and it does so with a −94.2% drawdown
+- The least negative CAGR of the four — note that all four CAGRs are negative over this window
+- About one point worse than `inverse_vol` on drawdown (−24.3% vs −23.2%)
 - 1000+ basis points ahead of `max_sharpe` on CAGR
 - 70 percentage points ahead of `max_sharpe` on MDD
 
-The "sophisticated" methods all underperform it on the full-risk
-picture.
+None of the other three beats it on both Sharpe and CAGR. The margins over
+`inverse_vol` are small, and no significance test is run here.
 
 ### What this means for portfolio construction
 
