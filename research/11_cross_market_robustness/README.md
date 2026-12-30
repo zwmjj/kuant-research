@@ -26,9 +26,15 @@ signal definitions, two independent universes.
 
 ## Method
 
-1. Load the 10-ETF US universe (yfinance, monthly).
-2. Load the 8-index CN universe (akshare, monthly).
-3. On each universe independently, build `mom12 / mom1 / lowvol / mr5`.
+1. Load the US universe: 10 U.S. sector ETFs (SPDR: XLK, XLF, XLE, XLV,
+   XLY, XLP, XLI, XLB, XLU, XLRE; yfinance, monthly).
+2. Load the CN universe: 8 China A-share indices (akshare, monthly). Seven
+   are CSI/SSE indices: CSI 300, CSI 500, CSI 1000, SSE 180 Value, SSE 180
+   Growth, CSI Dividend and CSI 300 Volatility Weighted. The eighth, ChiNext
+   (399006), is a Shenzhen Stock Exchange index.
+3. On each universe independently, build `mom12` (12-month momentum),
+   `mom1` (one-month reversal), `lowvol` (low 12-month volatility) and
+   `mr5` (five-month mean reversion).
 4. Run the quintile L/S backtest with identical cost/penalty settings.
 5. Compute full + IS/OOS Sharpe for every (market, signal) pair.
 6. Compute the pairwise cross-market correlation of matching signal
